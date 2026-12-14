@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"testman\startup_stm32f103xb.o"
+"testman\main.o"
+"testman\stm32f1xx_it.o"
+"testman\stm32f1xx_hal_msp.o"
+"testman\fonts.o"
+"testman\st7789.o"
+"testman\stm32f1xx_hal_gpio_ex.o"
+"testman\stm32f1xx_hal_spi.o"
+"testman\stm32f1xx_hal.o"
+"testman\stm32f1xx_hal_rcc.o"
+"testman\stm32f1xx_hal_rcc_ex.o"
+"testman\stm32f1xx_hal_gpio.o"
+"testman\stm32f1xx_hal_dma.o"
+"testman\stm32f1xx_hal_cortex.o"
+"testman\stm32f1xx_hal_pwr.o"
+"testman\stm32f1xx_hal_flash.o"
+"testman\stm32f1xx_hal_flash_ex.o"
+"testman\stm32f1xx_hal_exti.o"
+"testman\system_stm32f1xx.o"
+--strict --scatter "testman\testman.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "testman.map" -o testman\testman.axf
